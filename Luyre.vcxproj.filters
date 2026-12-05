@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="tester">
+      <UniqueIdentifier>{f5279539-7799-45a0-8e63-614cb8d00692}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{40a772de-500f-4103-81ab-dabed04ca1ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Logbook">
+      <UniqueIdentifier>{14c0dc74-40da-4b17-bb92-b82e21563b67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Command">
+      <UniqueIdentifier>{f9688b98-132c-4f4e-b9ad-edd357fdc52f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Inputer">
+      <UniqueIdentifier>{17d5910c-bc3f-43a1-a68e-35b047e95593}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Lexer">
+      <UniqueIdentifier>{8361b622-a76f-4b49-a1b9-78614ba9f405}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Parser">
+      <UniqueIdentifier>{17536bb7-364f-406d-a317-994bbf1b888c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="1.luyre">
+      <Filter>tester</Filter>
+    </None>
+    <None Include="2.luyre">
+      <Filter>tester</Filter>
+    </None>
+    <None Include="3.luyre">
+      <Filter>tester</Filter>
+    </None>
+    <None Include="4.luyre">
+      <Filter>tester</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Entry.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="LogBook.ixx">
+      <Filter>Core\Logbook</Filter>
+    </ClCompile>
+    <ClCompile Include="Argument.ixx">
+      <Filter>Core\Command</Filter>
+    </ClCompile>
+    <ClCompile Include="Inputer.ixx">
+      <Filter>Core\Inputer</Filter>
+    </ClCompile>
+    <ClCompile Include="FileInput.ixx">
+      <Filter>Core\Inputer</Filter>
+    </ClCompile>
+    <ClCompile Include="Lexer.ixx">
+      <Filter>Core\Lexer</Filter>
+    </ClCompile>
+    <ClCompile Include="LogMsg.ixx">
+      <Filter>Core\Logbook</Filter>
+    </ClCompile>
+    <ClCompile Include="Rule.ixx">
+      <Filter>Core\Parser</Filter>
+    </ClCompile>
+    <ClCompile Include="CoreGrammar.ixx">
+      <Filter>Core\Parser</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

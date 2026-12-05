@@ -1,0 +1,6 @@
+#include "2.luyre"
+
+int main ( ) {
+	stdOutput . print ( "Hello Luyre!" ) ;
+	return 0 ;
+}

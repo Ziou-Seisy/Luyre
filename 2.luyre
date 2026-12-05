@@ -1,0 +1,6 @@
+class StdOutput {
+public :
+	void print ( const String & ) ;
+}
+
+StdOutput stdOutput ;

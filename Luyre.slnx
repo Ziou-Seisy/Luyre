@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Luyre.vcxproj" Id="c6d7533a-c7b0-422b-97e7-cf0baea4323a" />
+</Solution>
